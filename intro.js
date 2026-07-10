@@ -2,7 +2,14 @@ const name = "ola";
 
 const age = 21;
 
-const favProLan = "javascript";
+const favProLan = "JavaScript";
 
-console.log("hello my name is", name, "," "i am", age, "years old", "my favorites programing language is", favProLan);
-
+console.log(
+  "Hello, my name is",
+  name + ",",
+  "I am",
+  age,
+  "years old.",
+  "My favorite programming language is",
+  favProLan + "."
+);
